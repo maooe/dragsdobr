@@ -1,0 +1,8 @@
+{
+  "name": "Drags do Brasil",
+  "description": "Plataforma de mapeamento e simulador de transformação drag com IA.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
